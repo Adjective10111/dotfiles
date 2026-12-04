@@ -25,6 +25,8 @@
 (defcfg
   process-unmapped-keys yes
   delegate-to-first-layer yes
+  log-layer-changes no
+  ;; log-layer-changes-name-only yes
 )
 
 (defvar
