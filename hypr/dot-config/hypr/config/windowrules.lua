@@ -6,6 +6,7 @@ hl.window_rule({
     move              = "73% 72%",
     size              = "25% 25%",
     pin               = true,
+    opaque            = true,
 })
 
 -- Gaming
@@ -55,6 +56,7 @@ hl.window_rule({ match = { class = "^(vesktop|discord)$" }, primaryWorkspace })
 hl.window_rule({ match = { class = "^(.*[Cc]alculator.*)$" }, float = true, size = "380 616" })
 hl.window_rule({ match = { class = "^(org.kde.keditfiletype)$" }, float = true })
 hl.window_rule({ match = { class = "^(org.kde.ark)$" }, size = "(monitor_w*0.40) (monitor_h*0.40)" })
+hl.window_rule({ match = { title = ".* · (NectarLink|Noun Ultra).*" }, float = true, size = "460 900", keep_aspect_ratio = true, opaque = true, })
 hl.window_rule({
     match = {
         class = "^(org.kde.dolphin)$",
@@ -128,4 +130,8 @@ hl.window_rule({
 
     no_focus = true,
 })
+
+-- Special Workspace
+
+-- hl.workspace_rule({ workspace = "special", scale_factor = .96 })
 
