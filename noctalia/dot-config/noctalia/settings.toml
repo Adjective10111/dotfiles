@@ -1,0 +1,422 @@
+config_version = 20
+
+[audio]
+colorize_icons = true
+enable_sounds = true
+sound_volume = 0.1599999964237213
+
+[bar]
+order = [ "SideBar" ]
+
+    [bar.SideBar]
+    background_opacity = 0.5999999865889549
+    center = [ "clock", "date", "notifications" ]
+    end = [
+        "keyboard_layout",
+        "tray",
+        "spacer_1",
+        "network",
+        "bluetooth",
+        "battery_dualsense",
+        "battery_buds",
+        "battery",
+        "volume",
+        "input_volume",
+        "brightness",
+        "caffeine",
+        "spacer_1",
+        "session"
+    ]
+    font_family = "FiraCode Nerd Font"
+    margin_ends = 0
+    position = "right"
+    start = [ "media", "workspaces", "active_window" ]
+
+[battery.device."/org/freedesktop/UPower/devices/battery_hidpp_battery_0"]
+warning_threshold = 10
+
+[battery.device."/org/freedesktop/UPower/devices/battery_ps_controller_battery_14o3ao9ao36o9boff"]
+warning_threshold = 15
+
+[battery.device."/org/freedesktop/UPower/devices/headset_dev_A0_B0_BD_DE_98_71"]
+warning_threshold = 15
+
+[brightness]
+minimum_brightness = 0.019999999552965164
+
+[control_center]
+hidden_tabs = [ "monitor" ]
+sidebar_section = "none"
+
+    [[control_center.shortcuts]]
+    type = "notification"
+
+    [[control_center.shortcuts]]
+    type = "mic_mute"
+
+    [[control_center.shortcuts]]
+    type = "caffeine"
+
+    [[control_center.shortcuts]]
+    type = "power_profile"
+
+[desktop_widgets]
+enabled = false
+schema_version = 2
+widget_order = []
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget]
+
+[dock]
+background_opacity = 0.7499999832361937
+colorize_icons = true
+icon_size = 32
+pinned = [ "kitty", "floorp", "dolphin", "zed" ]
+reserve_space = false
+show_dots = true
+smart_auto_hide = true
+
+[idle]
+behavior_order = [ "lock", "screen-off" ]
+pre_action_fade_seconds = 5
+
+    [idle.behavior.lock]
+    action = "lock"
+    enabled = true
+    timeout = 300.0
+
+    [idle.behavior.screen-off]
+    action = "screen_off"
+    enabled = true
+    timeout = 310.0
+
+[keybinds]
+cancel = [ "Escape" ]
+down = [ "Down", "Ctrl+n" ]
+left = [ "Left", "Ctrl+h" ]
+right = [ "Right", "Ctrl+l" ]
+up = [ "Up", "Ctrl+p" ]
+
+[location]
+address = "Bandar Abbas, Iran"
+
+[lockscreen]
+blur_intensity = 0.36999999172985554
+transition = [ "disc", "honeycomb", "wipe", "zoom" ]
+transition_duration = 500
+wallpaper = "/home/adjective/Pictures/Wallpapers/PlayStation/Good Wallpapers/playstation-wallpapers_ghost-of-tsushima-desktop_manga-4K-01-ps4-26jun20-en-us.png"
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = [
+    "lockscreen-login-box@eDP-1",
+    "lockscreen-widget-0000000000000001",
+    "lockscreen-widget-0000000000000002",
+    "lockscreen-widget-0000000000000003"
+]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 70.0
+    box_width = 400.0
+    cx = 960.0
+    cy = 575.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.0
+        background_radius = 12.0
+        center_password_text = true
+        input_opacity = 0.85
+        input_radius = 6.0
+        layout = "compact"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = false
+        show_media = true
+        show_session_buttons = true
+        show_unlock_hint = false
+        show_weather = true
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
+    box_height = 128.0
+    box_width = 496.0
+    cx = 960.0
+    cy = 460.0000305175781
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "clock"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
+        background = false
+        center_text = true
+        clock_style = "digital"
+        color = "on_surface_variant"
+        font_family = "Bitstream Vera Serif"
+        shadow = true
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
+    box_height = 160.0
+    box_width = 208.0
+    cx = 1288.0
+    cy = 540.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "weather"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
+        background = false
+        color = "primary"
+        font_family = "Adwaita Sans"
+        forecast_days = 3
+        show_forecast = true
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000003]
+    box_height = 160.0
+    box_width = 192.0
+    cx = 640.0
+    cy = 556.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "media_player"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000003.settings]
+        background_color = "surface"
+        background_opacity = 0.45
+        background_padding = 10
+        background_radius = 12
+        color = "primary"
+        font_family = "FantasqueSansM Nerd Font"
+        hide_when_no_media = true
+        layout = "vertical"
+
+[notification]
+background_opacity = 0.7999999821186066
+colorize_icons = true
+filter_order = [ "filter" ]
+layer = "overlay"
+position = "top_center"
+
+    [notification.filter.filter]
+    allow_permanent = false
+    bypass_dnd = false
+    enabled = true
+    match = "kde connect"
+    match_content = "Telegram|Messages|Call|Instagram"
+    play_sound = true
+    save_history = false
+    show_toast = true
+
+[osd]
+background_opacity = 0.7999999821186066
+offset_y = 12
+position_vertical = "bottom_right"
+
+[plugin_settings."noctalia/mpvpaper"]
+video_directory = "~/Pictures/Wallpapers/videos"
+
+[plugins]
+enabled = []
+
+[shell]
+font_family = "CaskaydiaCove NFP"
+password_style = "random"
+polkit_agent = true
+polkit_colorize_icons = true
+screen_time_colorize_icons = true
+screen_time_enabled = true
+
+    [shell.keyboard_layout.custom_labels]
+    Persian = "FA"
+
+    [shell.launcher]
+    categories = false
+    colorize_icons = true
+
+        [shell.launcher.providers.calculator]
+        prefix = ""
+
+        [shell.launcher.providers.emoji]
+        prefix = "emoji"
+
+        [shell.launcher.providers.windows]
+        global = true
+        prefix = "win"
+
+    [shell.panel]
+    clipboard_position = "bottom_center"
+    control_center_position = "center"
+    open_near_click_control_center = true
+    session_placement = "floating"
+    session_position = "center"
+
+    [shell.screen_corners]
+    enabled = true
+
+    [shell.screenshot]
+    directory = "~/Pictures/Screenshots"
+
+    [shell.session]
+    grid = true
+    grid_columns = 2
+
+        [[shell.session.actions]]
+        action = "lock"
+        countdown_seconds = 0.0
+        enabled = true
+        shortcut = "1"
+        variant = "default"
+
+        [[shell.session.actions]]
+        action = "logout"
+        countdown_seconds = 0.0
+        enabled = true
+        shortcut = "2"
+        variant = "default"
+
+        [[shell.session.actions]]
+        action = "reboot"
+        countdown_seconds = 3.0
+        enabled = true
+        shortcut = "3"
+        variant = "default"
+
+        [[shell.session.actions]]
+        action = "shutdown"
+        countdown_seconds = 3.0
+        enabled = true
+        shortcut = "4"
+        variant = "destructive"
+
+    [shell.window_switcher]
+    colorize_icons = true
+
+[theme]
+builtin = "Noctalia"
+community_palette = "Oxocarbon"
+mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "m3-tonal-spot"
+
+    [theme.templates]
+    builtin_ids = []
+    enable_builtin_templates = false
+    enable_community_templates = false
+
+[wallpaper]
+directory = "/home/adjective/Pictures/Wallpapers"
+per_monitor_directories = true
+
+    [wallpaper.default]
+    path = "/home/adjective/Pictures/Wallpapers/Ghost of Tsushima/Ghost of Tsushima_20220303004353.png"
+
+    [wallpaper.last]
+    path = "/home/adjective/Pictures/Wallpapers/Ghost of Tsushima/Ghost of Tsushima_20220303004353.png"
+
+    [wallpaper.monitors.eDP-1]
+    path = "/home/adjective/Pictures/Wallpapers/Ghost of Tsushima/Ghost of Tsushima_20220303004353.png"
+
+[widget.active_window]
+capsule = true
+capsule_fill = "on_primary"
+capsule_opacity = 0.32
+capsule_padding = 10
+color = "primary"
+colorize_icons = true
+font_weight = 600
+title_scroll = "on_hover"
+
+[widget.battery]
+device = "/org/freedesktop/UPower/devices/battery_hidpp_battery_0"
+show_label = false
+
+[widget.battery_buds]
+device = "/org/freedesktop/UPower/devices/headset_dev_A0_B0_BD_DE_98_71"
+show_label = false
+type = "battery"
+
+[widget.battery_dualsense]
+device = "/org/freedesktop/UPower/devices/battery_ps_controller_battery_14o3ao9ao36o9boff"
+show_label = false
+type = "battery"
+
+[widget.brightness]
+show_label = false
+
+[widget.clock]
+color = "primary"
+font_weight = 700
+scale = 1.25
+
+[widget.date]
+anchor = true
+capsule = true
+capsule_opacity = 0.0
+color = "secondary"
+font_weight = 600
+scale = 1.1
+
+[widget.input_volume]
+show_label = false
+
+[widget.keyboard_layout]
+capsule_foreground = "outline_variant"
+capsule_opacity = 0.2
+color = "outline_variant"
+glyph = "language-hiragana"
+hide_when_single_layout = true
+
+[widget.media]
+capsule = true
+title_scroll = "on_hover"
+
+[widget.network]
+show_label = false
+
+[widget.notifications]
+color = "tertiary"
+
+[widget.session]
+color = "error"
+
+[widget.spacer_1]
+type = "spacer"
+
+[widget.taskbar]
+colorize_icons = true
+
+[widget.tray]
+colorize_icons = true
+drawer = true
+hidden = [ "blueman", "network" ]
+pinned = [ "steam" ]
+
+[widget.volume]
+show_label = false
+
+[widget.workspaces]
+colorize_icons = true
+label_source = "name"
+labels_only_when_occupied = true
+max_label_chars = 4
