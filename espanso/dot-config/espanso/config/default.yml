@@ -40,4 +40,4 @@
 
 undo_backspace: true
 search_shortcut: off
-backspace_limit: 0
+backspace_limit: 1
