@@ -2,7 +2,7 @@
 ;; Kanata config
 ;; CachyOS + Hyprland
 ;;
-;; HRM -> ACGS -> G: Super, S: Shift
+;; HRM -> AGCS -> G: Meta, S: Shift
 ;;
 ;; Design:
 ;;   base
@@ -33,6 +33,7 @@
   tap-time 200
   hold-time 200
   dance-time 350
+  concurrent-tap-hold yes
 )
 
 (defsrc

@@ -11,8 +11,8 @@
   y S-1   ;; ! not
 
   a @lsym-alt
-  s @lsym-ctrl
-  d @lsym-super
+  s @lsym-meta
+  d @lsym-ctrl
   f @lsym-shift
   g S-Minus     ;; underline
 
@@ -32,8 +32,8 @@
 
   h S-Backquote ;; home~
   j @rsym-shift ;; 1
-  k @rsym-super ;; 2
-  l @rsym-ctrl  ;; 3
+  k @rsym-ctrl  ;; 2
+  l @rsym-meta  ;; 3
   ; @rsym-alt   ;; 0
 
   n 4
@@ -46,19 +46,19 @@
 (defalias
   lsym-alt
     (t! taphold (t! doubletap S-7 S-Backslash) lalt)
+  lsym-meta
+    (t! taphold (t! doubletap [ ]) lmet)
   lsym-ctrl
-    (t! taphold (t! doubletap [ ]) lctl)
-  lsym-super
-    (t! taphold (t! doubletap S-[ S-]) lmet)
+    (t! taphold (t! doubletap S-[ S-]) lctl)
   lsym-shift
     (t! taphold (t! doubletap S-9 S-0) lsft)
 
   rsym-shift
     (t! taphold 1 rsft)
-  rsym-super
-    (t! taphold 2 lmet)
   rsym-ctrl
-    (t! taphold 3 rctl)
+    (t! taphold 2 rctl)
+  rsym-meta
+    (t! taphold 3 rmet)
   rsym-alt
     (t! taphold 0 ralt)
 )
