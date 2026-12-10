@@ -40,10 +40,6 @@ hl.bind(mainMod .. " + TAB", layoutSwitch)
 hl.bind(mainMod .. " + ALT + TAB", hl.dsp.layout("togglesplit"))
 
 -- Change focus
-hl.bind(mainMod .. " + Left", hl.dsp.focus({ direction = "left" }))
-hl.bind(mainMod .. " + Up", hl.dsp.focus({ direction = "up" }))
-hl.bind(mainMod .. " + Down", hl.dsp.focus({ direction = "down" }))
-hl.bind(mainMod .. " + Right", hl.dsp.focus({ direction = "right" }))
 hl.bind(mainMod .. " + H", hl.dsp.focus({ direction = "left" }))
 hl.bind(mainMod .. " + J", hl.dsp.focus({ direction = "down" }))
 hl.bind(mainMod .. " + K", hl.dsp.focus({ direction = "up" }))
@@ -51,19 +47,15 @@ hl.bind(mainMod .. " + L", hl.dsp.focus({ direction = "right" }))
 hl.bind("ALT + Tab", hl.dsp.window.cycle_next({ tiled = true }))
 
 -- Move active window around current workspace
-hl.bind(mainMod .. " + SHIFT + Left",      hl.dsp.window.move({ direction = "l",     group_aware = true }))
-hl.bind(mainMod .. " + SHIFT + Up",        hl.dsp.window.move({ direction = "u",     group_aware = true }))
-hl.bind(mainMod .. " + SHIFT + Down",      hl.dsp.window.move({ direction = "d",     group_aware = true }))
-hl.bind(mainMod .. " + SHIFT + Right",     hl.dsp.window.move({ direction = "r",     group_aware = true }))
 hl.bind(mainMod .. " + SHIFT + H",         hl.dsp.window.move({ direction = "left",  group_aware = true }))
 hl.bind(mainMod .. " + SHIFT + J",         hl.dsp.window.move({ direction = "down",  group_aware = true }))
 hl.bind(mainMod .. " + SHIFT + K",         hl.dsp.window.move({ direction = "up",    group_aware = true }))
-hl.bind(mainMod .. " + SHIFT + L", hl.dsp.window.move({ direction = "right", group_aware = true }))
+hl.bind(mainMod .. " + SHIFT + L",         hl.dsp.window.move({ direction = "right", group_aware = true }))
 
-hl.bind(mainMod .. " + CONTROL + SHIFT + Left",      hl.dsp.window.move({ workspace = "r-1" }))
-hl.bind(mainMod .. " + CONTROL + SHIFT + Right",     hl.dsp.window.move({ workspace = "r+1" }))
-hl.bind(mainMod .. " + CONTROL + SHIFT + H",         hl.dsp.window.move({ workspace = "r-1" }))
-hl.bind(mainMod .. " + CONTROL + SHIFT + L", hl.dsp.window.move({ workspace = "r+1" }))
+hl.bind(mainMod .. " + SHIFT + Right",  hl.dsp.window.move({ workspace = "r+1" }))
+hl.bind(mainMod .. " + SHIFT + Left",   hl.dsp.window.move({ workspace = "r-1" }))
+hl.bind(mainMod .. " + CONTROL + SHIFT + H",    hl.dsp.window.move({ workspace = "r-1" }))
+hl.bind(mainMod .. " + CONTROL + SHIFT + L",    hl.dsp.window.move({ workspace = "r+1" }))
 
 -- Move floating window
 hl.bind(mainMod .. " + Z", hl.dsp.window.center())
