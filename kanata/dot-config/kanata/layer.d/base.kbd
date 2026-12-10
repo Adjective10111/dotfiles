@@ -1,7 +1,7 @@
 (deflayer base
   @plain-toggle @pgupdn @endhome
   tab            q       w        e         r         t  y  u         i         o        p               [     ]    \
-  @esc-nav       @a-alt  @s-meta  @d-ctrl   @f-shift  g  h  @j-shift  @k-ctrl   @l-meta  @semicolon-alt  '     ret
+  @esc-nav       @a-alt  @s-ctrl  @d-super  @f-shift  g  h  @j-shift  @k-super  @l-ctrl  @semicolon-alt  '     ret
   @shift-symnum  z       x        c         v         b  n  m         ,         .        /               rsft
   lctl           lmet    bspc                   @space-num                   @change-lang      rctl
 )
@@ -40,22 +40,23 @@
   (f     k) del
 )
 
+;; HRM -> ACGS -> G: Super, S: Shift
 (defalias
   a-alt
     (t! taphold a lalt)
-  s-meta
-    (t! taphold s lmet)
-  d-ctrl
-    (t! taphold d lctl)
+  s-ctrl
+    (t! taphold s lctl)
+  d-super
+    (t! taphold d lmet)
   f-shift
     (t! taphold @chxtf lsft)
 
   j-shift
     (t! taphold @chxtj rsft)
-  k-ctrl
-    (t! taphold @chxtk rctl)
-  l-meta
-    (t! taphold l rmet)
+  k-super
+    (t! taphold @chxtk lmet)
+  l-ctrl
+    (t! taphold l rctl)
   semicolon-alt
     (t! taphold ; ralt)
 )
