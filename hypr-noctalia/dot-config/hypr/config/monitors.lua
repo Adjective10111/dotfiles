@@ -4,6 +4,6 @@ hl.monitor({
 	output    =  "", --  default
 	mode      =  "preferred",
 	position  =  "auto",
-	scale     =  1
+	scale     =  1,
+	transform =  0,
 })
-
